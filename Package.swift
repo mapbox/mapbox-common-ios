@@ -4,8 +4,8 @@
 import PackageDescription
 import Foundation
 
-let version = "23.13.2"
-let checksum = "0eb6f6ec81ee3a9567bb293f67c53ebf003595223abf4b933dc374b2650caadf"
+let version = "23.13.3"
+let checksum = "82b090b55bf61e3f4a9e480ed4e7472332465c5ee81941157b6f4921806f2c14"
 
 let package = Package(
     name: "MapboxCommon",
